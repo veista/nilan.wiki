@@ -1,4 +1,4 @@
-**Compact P**\
+**RS485 TO ETH (B)**\
 (There are more options how to make integration work, this is only one of them)
 
 1. Buy Bridge\
